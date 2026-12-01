@@ -49,6 +49,10 @@
       #mapzoom {
         transform-origin: 661.5px 292.5px;
       }
+      /* El acercamiento final del castillo se ancla en su puerta */
+      #castlecam {
+        transform-origin: 1200px 915px;
+      }
       #mapa-nitido {
         opacity: 0;
       }
@@ -66,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="23.2"
+      data-duration="34.6"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -101,11 +105,18 @@
         </div>
       </div>
 
+      <!-- 5. Tommy y su perro frente a la puerta del castillo -->
+      <div id="shot5" class="shot" data-layout-allow-overflow="" style="z-index: 5">
+        <div id="cam5" class="cam">
+          <video id="v5" class="clip" src="assets/04-puerta-castillo.mp4" data-start="22.6" data-duration="12" data-track-index="7" data-has-audio="true" data-volume="1" playsinline></video>
+        </div>
+      </div>
+
       <!-- Destello del relámpago -->
       <div id="flash"></div>
 
       <!-- Música de fondo: cámara barroca con violín, leve en todo el video (baja sola durante el trueno) -->
-      <audio id="bgm" src="assets/music/violin-barroco.m4a" data-start="0" data-duration="23.2" data-track-index="6" data-volume="0.2"></audio>
+      <audio id="bgm" src="assets/music/violin-barroco.m4a" data-start="0" data-duration="34.6" data-track-index="6" data-volume="0.2"></audio>
 
       <!-- Sonido: zumbido que crece durante el zoom y revienta en el destello, más el golpe del trueno -->
       <audio id="sfx-zumbido" src="assets/sfx/zumbido-trueno.mp3" data-start="16.35" data-duration="3.9" data-track-index="4" data-volume="0.8"></audio>
@@ -114,7 +125,7 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 23.2 }, 0);
+      tl.to({}, { duration: 34.6 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;
@@ -137,7 +148,7 @@
       tl.to("#flash", { opacity: 0, duration: 0.6, ease: "power2.out" }, HIT + 0.2);
 
       // Sacudida corta de cámara con el trueno, y el castillo se asienta poco a poco
-      tl.fromTo("#castlecam", { scale: 1.05 }, { scale: 1.0, duration: 5, ease: "power1.out" }, HIT);
+      tl.fromTo("#castlecam", { scale: 1.05 }, { scale: 1.0, duration: 3.6, ease: "power1.out" }, HIT);
       tl.fromTo(
         "#castlecam",
         { x: 0, y: 0 },
@@ -154,6 +165,12 @@
         },
         HIT,
       );
+
+      // Entramos a la puerta: zoom a la puerta del castillo hasta igualar la puerta de la escena 5
+      // (puerta del castillo: centro 1200,915 y ~224 px de ancho → centro 990,480 y ~1170 px)
+      tl.to("#castlecam", { scale: 5.2, x: -210, y: -435, duration: 1.2, ease: "power3.in" }, 21.8);
+      tl.fromTo("#shot5", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "sine.inOut" }, 22.7);
+      tl.fromTo("#cam5", { scale: 1.08 }, { scale: 1.0, duration: 1.4, ease: "power2.out" }, 22.6);
 
       window.__timelines["main"] = tl;
     </script>
