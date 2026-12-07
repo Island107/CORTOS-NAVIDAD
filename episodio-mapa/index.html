@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="85.6"
+      data-duration="88.2"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -168,6 +168,12 @@
           <video id="v12" class="clip" src="assets/12-reaccion-abrazo.mp4" data-start="83.8" data-duration="1.8" data-track-index="22" data-has-audio="true" playsinline></video>
         </div>
       </div>
+      <!-- 13. Huyen corriendo por el pasillo (primeros 2.6 s del clip) -->
+      <div id="shot13" class="shot" style="z-index: 14">
+        <div class="cam">
+          <video id="v13" class="clip" src="assets/13-huyen-corte.mp4" data-start="85.6" data-duration="2.6" data-track-index="24" data-has-audio="true" playsinline></video>
+        </div>
+      </div>
 
       <!-- Destello del relámpago -->
       <div id="flash"></div>
@@ -197,7 +203,7 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 85.6 }, 0);
+      tl.to({}, { duration: 88.2 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;
