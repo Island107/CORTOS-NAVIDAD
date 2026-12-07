@@ -1,4 +1,4 @@
-# .media · 20 assets
+# .media · 21 assets
 
 id       type   dur   dims   path                          description
 sfx_001  sfx    5.4s  —      .media/audio/sfx/sfx_001.mp3  A short, gritty scrape builds into a massive, heavy burst, followed by a fading trail of crackling and crumbling textures.
@@ -21,3 +21,4 @@ sfx_010  sfx    5.9s  —      .media/audio/sfx/sfx_010.mp3  A deep, resonant th
 bgm_008  bgm    32s   —      .media/audio/bgm/bgm_008.wav  light playful suspense, quirky pizzicato, soft tension, kid-friendly
 bgm_009  bgm    59s   —      .media/audio/bgm/bgm_009.wav  sneaky pizzicato, fast percussion, playful chase theme, orchestral cartoon style
 bgm_010  bgm    62s   —      .media/audio/bgm/bgm_010.wav  joyful instrumental Christmas background, soft sleigh bells, gentle, under narration
+bgm_011  bgm    76s   —      .media/audio/bgm/bgm_011.wav  cinematic children's adventure, mysterious and atmospheric, warm dusk strings, subtle suspenseful pulses

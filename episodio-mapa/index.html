@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="126.5"
+      data-duration="136"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -216,6 +216,16 @@
           <video id="v20" class="clip" src="assets/20b-confesion.mp4" data-start="116.7" data-duration="9.8" data-track-index="32" data-has-audio="true" playsinline></video>
         </div>
       </div>
+      <!-- 21. Cierre: Tom recibe el cascabel mágico; acercamiento al cascabel y fundido a negro -->
+      <div id="shot21" class="shot" style="z-index: 22">
+        <div class="cam">
+          <video id="v21" class="clip" src="assets/21-cierre.mp4" data-start="126.5" data-duration="8" data-track-index="35" data-has-audio="true" playsinline></video>
+          <div id="freeze21" class="cam clip" data-start="134.5" data-duration="1.5" data-track-index="36">
+            <img src="assets/cierre-ultimo-cuadro.png" alt="" />
+          </div>
+        </div>
+      </div>
+      <div id="fin" style="position:absolute;inset:0;background:#000;opacity:0;z-index:60"></div>
 
       <!-- Destello del relámpago -->
       <div id="flash"></div>
@@ -243,15 +253,15 @@
       <!-- Suspenso del caballero: reemplaza el ronquido y el golpe del clip -->
       <audio id="snd-suspenso-caballero" src="assets/sonido/suspenso-caballero.m4a" data-start="75.6" data-duration="7.2" data-track-index="21" data-volume="1"></audio>
       <audio id="snd-suspenso-reaccion" src="assets/sonido/suspenso-reaccion.m4a" data-start="82.8" data-duration="1.8" data-track-index="23" data-volume="1"></audio>
-      <!-- Persecución: música de suspenso juguetona (pizzicato) desde que huyen hasta el portazo del armario -->
-      <audio id="mus-persecucion" src="assets/music/persecucion-infantil.m4a" data-start="84.6" data-duration="10.4" data-track-index="33" data-volume="1"></audio>
-      <!-- Desenlace: canción navideña alegre y suave de fondo -->
-      <audio id="mus-navidad" src="assets/music/navidad-feliz.m4a" data-start="116.7" data-duration="9.8" data-track-index="34" data-volume="1"></audio>
+      <!-- Suspenso para niños: entra cuando se rompe el espejo, crece hasta que abren el armario y se calla cuando los descubren -->
+      <audio id="mus-suspenso" src="assets/music/suspenso-tension.m4a" data-start="73.7" data-duration="37" data-track-index="33" data-volume="1"></audio>
+      <!-- Desenlace: canción navideña alegre y suave de fondo, desde el caballero tras la confesión hasta el final -->
+      <audio id="mus-navidad" src="assets/music/navidad-feliz.m4a" data-start="116.7" data-duration="19.3" data-track-index="34" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 126.5 }, 0);
+      tl.to({}, { duration: 136 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 17.2;
@@ -304,6 +314,9 @@
 
       // Suspenso: cuando el caballero queda quieto (3.6 s del clip), zoom lento a su silueta
       tl.fromTo("#zoom11", { scale: 1, x: 0, y: 0 }, { scale: 1.35, x: -150, y: -50, duration: 3.4, ease: "sine.inOut" }, 79.4);
+
+      // Fin: fundido a negro sobre el último cuadro
+      tl.to("#fin", { opacity: 1, duration: 1.5, ease: "sine.inOut" }, 134.5);
 
       window.__timelines["main"] = tl;
     </script>
