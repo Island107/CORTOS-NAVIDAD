@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="83.8"
+      data-duration="85.6"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -163,6 +163,11 @@
           </div>
         </div>
       </div>
+      <div id="shot12" class="shot" style="z-index: 13">
+        <div class="cam">
+          <video id="v12" class="clip" src="assets/12-reaccion-abrazo.mp4" data-start="83.8" data-duration="1.8" data-track-index="22" data-has-audio="true" playsinline></video>
+        </div>
+      </div>
 
       <!-- Destello del relámpago -->
       <div id="flash"></div>
@@ -187,11 +192,12 @@
       <audio id="snd-fuego-sigue" src="assets/sonido/fuego-sigue.m4a" data-start="54.8" data-duration="1.6" data-track-index="16" data-volume="1"></audio>
       <!-- Suspenso del caballero: reemplaza el ronquido y el golpe del clip -->
       <audio id="snd-suspenso-caballero" src="assets/sonido/suspenso-caballero.m4a" data-start="76.6" data-duration="7.2" data-track-index="21" data-volume="1"></audio>
+      <audio id="snd-suspenso-reaccion" src="assets/sonido/suspenso-reaccion.m4a" data-start="83.8" data-duration="1.8" data-track-index="23" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 83.8 }, 0);
+      tl.to({}, { duration: 85.6 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;
