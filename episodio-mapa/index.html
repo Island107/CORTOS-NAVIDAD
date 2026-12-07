@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="123.7"
+      data-duration="126.5"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -210,10 +210,10 @@
           <video id="v19" class="clip" src="assets/19-descubiertos.mp4" data-start="110.7" data-duration="6" data-track-index="30" data-has-audio="true" playsinline></video>
         </div>
       </div>
-      <!-- 20. Tras la confesión de Tom, el caballero les entrega el cascabel dorado (clip completo, 7 s) -->
+      <!-- 20. Tras la confesión de Tom, el caballero les entrega el cascabel dorado (primeros 9.8 s) -->
       <div id="shot20" class="shot" style="z-index: 21">
         <div class="cam">
-          <video id="v20" class="clip" src="assets/20-confesion.mp4" data-start="116.7" data-duration="7" data-track-index="32" data-has-audio="true" playsinline></video>
+          <video id="v20" class="clip" src="assets/20b-confesion.mp4" data-start="116.7" data-duration="9.8" data-track-index="32" data-has-audio="true" playsinline></video>
         </div>
       </div>
 
@@ -246,12 +246,12 @@
       <!-- Persecución: música de suspenso juguetona (pizzicato) desde que huyen hasta el portazo del armario -->
       <audio id="mus-persecucion" src="assets/music/persecucion-infantil.m4a" data-start="84.6" data-duration="10.4" data-track-index="33" data-volume="1"></audio>
       <!-- Desenlace: canción navideña alegre y suave de fondo -->
-      <audio id="mus-navidad" src="assets/music/navidad-feliz.m4a" data-start="116.7" data-duration="7" data-track-index="34" data-volume="1"></audio>
+      <audio id="mus-navidad" src="assets/music/navidad-feliz.m4a" data-start="116.7" data-duration="9.8" data-track-index="34" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 123.7 }, 0);
+      tl.to({}, { duration: 126.5 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 17.2;
