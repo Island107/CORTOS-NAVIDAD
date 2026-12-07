@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="96.1"
+      data-duration="99.1"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -186,6 +186,12 @@
           <video id="v15" class="clip" src="assets/15-armario-esconden.mp4" data-start="91.1" data-duration="5" data-track-index="26" data-has-audio="true" playsinline></video>
         </div>
       </div>
+      <!-- 16. Escondidos en el armario; se acercan pasos metálicos de armadura (primeros 3 s, sin el personaje del seg. 4) -->
+      <div id="shot16" class="shot" style="z-index: 17">
+        <div class="cam">
+          <video id="v16" class="clip" src="assets/16-armario-pasos.mp4" data-start="96.1" data-duration="3" data-track-index="27" data-has-audio="true" playsinline></video>
+        </div>
+      </div>
 
       <!-- Destello del relámpago -->
       <div id="flash"></div>
@@ -215,7 +221,7 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 96.1 }, 0);
+      tl.to({}, { duration: 99.1 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;

@@ -1,4 +1,4 @@
-# .media · 14 assets
+# .media · 17 assets
 
 id       type   dur   dims   path                          description
 sfx_001  sfx    5.4s  —      .media/audio/sfx/sfx_001.mp3  A short, gritty scrape builds into a massive, heavy burst, followed by a fading trail of crackling and crumbling textures.
@@ -15,3 +15,6 @@ bgm_007  bgm    66s   —      .media/audio/bgm/bgm_007.wav  elegant and soft ba
 sfx_005  sfx    9.6s  —      .media/audio/sfx/sfx_005.mp3  A low, breathy rumble slowly swells into an eerie, resonant, and hollow drone before fading out.
 sfx_006  sfx    9.6s  —      .media/audio/sfx/sfx_006.mp3  A low, breathy rumble slowly swells into an eerie, resonant, and hollow drone before fading out.
 sfx_007  sfx    9.6s  —      .media/audio/sfx/sfx_007.mp3  A low, breathy rumble slowly swells into an eerie, resonant, and hollow drone before fading out.
+sfx_008  sfx    1.2s  —      .media/audio/sfx/sfx_008.mp3  A sharp, ringing metallic strike with a short, resonant decay.
+sfx_009  sfx    3.6s  —      .media/audio/sfx/sfx_009.mp3  A sharp, heavy impact strikes and slowly fades into a long, airy, echoing reverberation.
+sfx_010  sfx    5.9s  —      .media/audio/sfx/sfx_010.mp3  A deep, resonant thump blooms into a long, metallic drone that slowly fades out.
