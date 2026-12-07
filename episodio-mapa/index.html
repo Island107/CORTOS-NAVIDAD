@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="107.7"
+      data-duration="111.7"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -198,6 +198,12 @@
           <video id="v17" class="clip" src="assets/17-caballero-pasa.mp4" data-start="99.1" data-duration="8.6" data-track-index="28" data-has-audio="true" playsinline></video>
         </div>
       </div>
+      <!-- 18. Dentro del armario cuchichean; se abre la puerta y entra la luz (primeros 4 s) -->
+      <div id="shot18" class="shot" style="z-index: 19">
+        <div class="cam">
+          <video id="v18" class="clip" src="assets/18-armario-se-abre.mp4" data-start="107.7" data-duration="4" data-track-index="29" data-has-audio="true" playsinline></video>
+        </div>
+      </div>
 
       <!-- Destello del relámpago -->
       <div id="flash"></div>
@@ -227,7 +233,7 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 107.7 }, 0);
+      tl.to({}, { duration: 111.7 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;
