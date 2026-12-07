@@ -1,4 +1,4 @@
-# .media · 17 assets
+# .media · 19 assets
 
 id       type   dur   dims   path                          description
 sfx_001  sfx    5.4s  —      .media/audio/sfx/sfx_001.mp3  A short, gritty scrape builds into a massive, heavy burst, followed by a fading trail of crackling and crumbling textures.
@@ -18,3 +18,5 @@ sfx_007  sfx    9.6s  —      .media/audio/sfx/sfx_007.mp3  A low, breathy rumb
 sfx_008  sfx    1.2s  —      .media/audio/sfx/sfx_008.mp3  A sharp, ringing metallic strike with a short, resonant decay.
 sfx_009  sfx    3.6s  —      .media/audio/sfx/sfx_009.mp3  A sharp, heavy impact strikes and slowly fades into a long, airy, echoing reverberation.
 sfx_010  sfx    5.9s  —      .media/audio/sfx/sfx_010.mp3  A deep, resonant thump blooms into a long, metallic drone that slowly fades out.
+bgm_008  bgm    32s   —      .media/audio/bgm/bgm_008.wav  light playful suspense, quirky pizzicato, soft tension, kid-friendly
+bgm_009  bgm    59s   —      .media/audio/bgm/bgm_009.wav  sneaky pizzicato, fast percussion, playful chase theme, orchestral cartoon style

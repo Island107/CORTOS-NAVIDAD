@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="99.1"
+      data-duration="107.7"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -192,6 +192,12 @@
           <video id="v16" class="clip" src="assets/16-armario-pasos.mp4" data-start="96.1" data-duration="3" data-track-index="27" data-has-audio="true" playsinline></video>
         </div>
       </div>
+      <!-- 17. Desde el armario ven pasar al caballero; música de suspenso infantil mezclada en el clip (8.6 s) -->
+      <div id="shot17" class="shot" style="z-index: 18">
+        <div class="cam">
+          <video id="v17" class="clip" src="assets/17-caballero-pasa.mp4" data-start="99.1" data-duration="8.6" data-track-index="28" data-has-audio="true" playsinline></video>
+        </div>
+      </div>
 
       <!-- Destello del relámpago -->
       <div id="flash"></div>
@@ -221,7 +227,7 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 99.1 }, 0);
+      tl.to({}, { duration: 107.7 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;
