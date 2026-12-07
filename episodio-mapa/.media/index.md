@@ -1,4 +1,4 @@
-# .media · 11 assets
+# .media · 14 assets
 
 id       type   dur   dims   path                          description
 sfx_001  sfx    5.4s  —      .media/audio/sfx/sfx_001.mp3  A short, gritty scrape builds into a massive, heavy burst, followed by a fading trail of crackling and crumbling textures.
@@ -12,3 +12,6 @@ bgm_004  bgm    33s   —      .media/audio/bgm/bgm_004.wav  soft solo classical
 bgm_005  bgm    33s   —      .media/audio/bgm/bgm_005.wav  soft solo classical instrument, cello or violin, warm and contemplative
 bgm_006  bgm    7s    —      .media/audio/bgm/bgm_006.wav  sweet delicate lullaby, soft bells and strings, festive and bright
 bgm_007  bgm    66s   —      .media/audio/bgm/bgm_007.wav  elegant and soft baroque chamber music, viola da gamba, 17th-18th century style, discreet and refined
+sfx_005  sfx    9.6s  —      .media/audio/sfx/sfx_005.mp3  A low, breathy rumble slowly swells into an eerie, resonant, and hollow drone before fading out.
+sfx_006  sfx    9.6s  —      .media/audio/sfx/sfx_006.mp3  A low, breathy rumble slowly swells into an eerie, resonant, and hollow drone before fading out.
+sfx_007  sfx    9.6s  —      .media/audio/sfx/sfx_007.mp3  A low, breathy rumble slowly swells into an eerie, resonant, and hollow drone before fading out.

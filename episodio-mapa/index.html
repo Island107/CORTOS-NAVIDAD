@@ -49,6 +49,10 @@
       #mapzoom {
         transform-origin: 661.5px 292.5px;
       }
+      /* Zoom de suspenso: se ancla en la silueta del caballero (750,400 en 1280x720 → 1125,600) */
+      #zoom11 {
+        transform-origin: 1125px 600px;
+      }
       #mapa-nitido {
         opacity: 0;
       }
@@ -66,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="76.8"
+      data-duration="83.8"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -150,6 +154,16 @@
         </div>
       </div>
 
+      <!-- 11. El caballero despierta y se levanta; al quedar quieto, zoom lento a su silueta (sin audio original) -->
+      <div id="shot11" class="shot" data-layout-allow-overflow="" style="z-index: 12">
+        <div id="zoom11" class="cam">
+          <video id="v11" class="clip" src="assets/11-caballero-despierta.mp4" data-start="76.8" data-duration="4" data-track-index="19" muted playsinline></video>
+          <div id="freeze11" class="cam clip" data-start="80.8" data-duration="3" data-track-index="20">
+            <img src="assets/caballero-ultimo-cuadro.png" alt="" />
+          </div>
+        </div>
+      </div>
+
       <!-- Destello del relámpago -->
       <div id="flash"></div>
 
@@ -171,11 +185,13 @@
       <audio id="snd-fuego-previo" src="assets/sonido/fuego-previo.m4a" data-start="49.8" data-duration="1" data-track-index="15" data-volume="1"></audio>
       <!-- L: el fuego del pasillo se sigue oyendo mientras están escondidos -->
       <audio id="snd-fuego-sigue" src="assets/sonido/fuego-sigue.m4a" data-start="54.8" data-duration="1.6" data-track-index="16" data-volume="1"></audio>
+      <!-- Suspenso del caballero: reemplaza el ronquido y el golpe del clip -->
+      <audio id="snd-suspenso-caballero" src="assets/sonido/suspenso-caballero.m4a" data-start="76.6" data-duration="7.2" data-track-index="21" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 76.8 }, 0);
+      tl.to({}, { duration: 83.8 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 18.2;
@@ -225,6 +241,9 @@
       tl.to("#flash", { opacity: 0.3, duration: 0.1, ease: "power2.out" }, CUT + 0.02);
       tl.to("#flash", { opacity: 0.75, duration: 0.05, ease: "none" }, CUT + 0.12);
       tl.to("#flash", { opacity: 0, duration: 0.55, ease: "power2.out" }, CUT + 0.17);
+
+      // Suspenso: cuando el caballero queda quieto (3.6 s del clip), zoom lento a su silueta
+      tl.fromTo("#zoom11", { scale: 1, x: 0, y: 0 }, { scale: 1.35, x: -150, y: -50, duration: 3.4, ease: "sine.inOut" }, 80.4);
 
       window.__timelines["main"] = tl;
     </script>
