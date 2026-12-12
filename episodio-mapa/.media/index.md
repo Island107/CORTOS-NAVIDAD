@@ -1,4 +1,4 @@
-# .media · 29 assets
+# .media · 36 assets
 
 id       type   dur   dims   path                          description
 sfx_001  sfx    5.4s  —      .media/audio/sfx/sfx_001.mp3  A short, gritty scrape builds into a massive, heavy burst, followed by a fading trail of crackling and crumbling textures.
@@ -30,3 +30,10 @@ bgm_016  bgm    42s   —      .media/audio/bgm/bgm_016.wav  upbeat warm Christm
 bgm_017  bgm    23s   —      .media/audio/bgm/bgm_017.wav  soft festive modern lo-fi hip-hop, holiday mood, low volume under voice
 bgm_018  bgm    43s   —      .media/audio/bgm/bgm_018.wav  warm upbeat holiday jazz, gentle and elegant, soft bass and brushed drums
 bgm_019  bgm    30s   —      .media/audio/bgm/bgm_019.wav  smooth jazz saxophone and piano instrumental, classy and festive
+bgm_020  bgm    21s   —      .media/audio/bgm/bgm_020.wav  warm smoky blues/jazz instrumental, double bass, brushed drums, lazy saxophone, vintage lounge feel
+bgm_021  bgm    40s   —      .media/audio/bgm/bgm_021.wav  smooth jazz saxophone, smoky club atmosphere, sophisticated and melodic
+bgm_022  bgm    47s   —      .media/audio/bgm/bgm_022.wav  bluesy warm background, slow shuffle, energetic, harmonica-inspired
+bgm_023  bgm    21s   —      .media/audio/bgm/bgm_023.wav  warm smoky blues/jazz instrumental, double bass, brushed drums, lazy saxophone, vintage lounge feel
+bgm_024  bgm    42s   —      .media/audio/bgm/bgm_024.wav  moody soulful New Orleans jazz, slow tempo, upright bass and muted trumpet
+bgm_025  bgm    23s   —      .media/audio/bgm/bgm_025.wav  upbeat lounge jazz, sophisticated and playful
+bgm_026  bgm    13s   —      .media/audio/bgm/bgm_026.wav  soft soul funk groove, warm and rhythmic
