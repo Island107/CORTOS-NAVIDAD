@@ -70,7 +70,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="144.5"
+      data-duration="147.5"
       data-width="1920"
       data-height="1080"
       data-fps="60"
@@ -235,6 +235,10 @@
           </div>
         </div>
       </div>
+      <!-- Pantalla final: "The End", entra con disolvencia sobre el último cuadro -->
+      <div id="theend" class="clip" data-start="143" data-duration="4.5" data-track-index="41" style="position:absolute;inset:0;opacity:0;z-index:59">
+        <img src="assets/the-end.png" alt="The End" style="width:100%;height:100%;object-fit:cover;display:block" />
+      </div>
       <div id="fin" style="position:absolute;inset:0;background:#000;opacity:0;z-index:60"></div>
 
       <!-- Destello del relámpago -->
@@ -266,12 +270,12 @@
       <!-- Suspenso para niños: entra cuando se rompe el espejo, crece hasta que abren el armario y se calla cuando los descubren -->
       <audio id="mus-suspenso" src="assets/music/suspenso-tension.m4a" data-start="74.6" data-duration="36.6" data-track-index="33" data-volume="1"></audio>
       <!-- Desenlace: canción navideña alegre y suave de fondo, desde el caballero tras la confesión hasta el final -->
-      <audio id="mus-navidad" src="assets/music/navidad-feliz.m4a" data-start="125.2" data-duration="19.3" data-track-index="34" data-volume="1"></audio>
+      <audio id="mus-navidad" src="assets/music/navidad-feliz.m4a" data-start="125.2" data-duration="22.3" data-track-index="34" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.to({}, { duration: 144.5 }, 0);
+      tl.to({}, { duration: 147.5 }, 0);
 
       // Momento del corte al castillo real (pico del relámpago)
       const HIT = 17.2;
@@ -326,7 +330,8 @@
       tl.fromTo("#zoom11", { scale: 1, x: 0, y: 0 }, { scale: 1.35, x: -150, y: -50, duration: 2.7, ease: "sine.inOut" }, 78.5);
 
       // Fin: fundido a negro sobre el último cuadro
-      tl.to("#fin", { opacity: 1, duration: 1.5, ease: "sine.inOut" }, 143);
+      tl.to("#theend", { opacity: 1, duration: 1.0, ease: "sine.inOut" }, 143);
+      tl.to("#fin", { opacity: 1, duration: 1.0, ease: "sine.inOut" }, 146.5);
 
       window.__timelines["main"] = tl;
     </script>
