@@ -1,4 +1,4 @@
-# .media · 21 assets
+# .media · 29 assets
 
 id       type   dur   dims   path                          description
 sfx_001  sfx    5.4s  —      .media/audio/sfx/sfx_001.mp3  A short, gritty scrape builds into a massive, heavy burst, followed by a fading trail of crackling and crumbling textures.
@@ -22,3 +22,11 @@ bgm_008  bgm    32s   —      .media/audio/bgm/bgm_008.wav  light playful suspe
 bgm_009  bgm    59s   —      .media/audio/bgm/bgm_009.wav  sneaky pizzicato, fast percussion, playful chase theme, orchestral cartoon style
 bgm_010  bgm    62s   —      .media/audio/bgm/bgm_010.wav  joyful instrumental Christmas background, soft sleigh bells, gentle, under narration
 bgm_011  bgm    76s   —      .media/audio/bgm/bgm_011.wav  cinematic children's adventure, mysterious and atmospheric, warm dusk strings, subtle suspenseful pulses
+bgm_012  bgm    43s   —      .media/audio/bgm/bgm_012.wav  warm upbeat holiday jazz, gentle and elegant, soft bass and brushed drums
+bgm_013  bgm    43s   —      .media/audio/bgm/bgm_013.wav  warm upbeat holiday jazz, gentle and elegant, soft bass and brushed drums
+bgm_014  bgm    30s   —      .media/audio/bgm/bgm_014.wav  upbeat Christmas swing, big band instrumental, festive brass and jazz piano
+bgm_015  bgm    43s   —      .media/audio/bgm/bgm_015.wav  warm upbeat holiday jazz, gentle and elegant, soft bass and brushed drums
+bgm_016  bgm    42s   —      .media/audio/bgm/bgm_016.wav  upbeat warm Christmas instrumental, piano, sleigh bells, upright bass, brushed drums, ducked under voice
+bgm_017  bgm    23s   —      .media/audio/bgm/bgm_017.wav  soft festive modern lo-fi hip-hop, holiday mood, low volume under voice
+bgm_018  bgm    43s   —      .media/audio/bgm/bgm_018.wav  warm upbeat holiday jazz, gentle and elegant, soft bass and brushed drums
+bgm_019  bgm    30s   —      .media/audio/bgm/bgm_019.wav  smooth jazz saxophone and piano instrumental, classy and festive
